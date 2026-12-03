@@ -11,7 +11,7 @@ Activity : My First PHP project
     echo "Hello World";
 
 # You can also include HTML tags inside echo  
-    echo "<h1>Welcome to PHP Programming</h>";
+    echo "<h1>Welcome to Full Stack Web Development Class</h1>";
     echo "<br>";
     echo "<h2>Selamat Datang</h2>";
 
@@ -27,7 +27,7 @@ Activity : My First PHP project
     echo "<br>$umur";
     echo "<br>$berat";
     echo "<br>$iStudent";
-    
+
     echo "<hr>";
     
     $nama = "Ali";
